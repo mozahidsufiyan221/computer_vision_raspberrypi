@@ -1,0 +1,94 @@
+python3 -m venv ky038
+source ky038/bin/activate
+deactivate
+
+ls /dev/video*
+libcamera-hello
+sudo apt update
+sudo apt clean
+sudo apt update --fix-missing
+sudo apt install -f
+sudo apt install python3-opencv
+sudo apt install python3-picamera2
+python3 -m pip install picamera2
+
+sudo apt install -y libcap-dev
+pip install --upgrade pip setuptools wheel
+pip install picamera2
+
+
+python3 -m pip install adafruit-circuitpython-dht lgpio RPi.GPIO
+Build and install lgpio from source
+Step-by-step:
+
+Clone the repo:
+
+git clone https://github.com/joan2937/lg
+cd lg/lgpio
+
+
+Build and install:
+
+make
+sudo make install
+
+
+Verify:
+Check if liblgpio.so is in your library path:
+
+ls /usr/local/lib | grep lgpio
+
+
+You should see something like:
+
+liblgpio.so
+
+
+Update linker cache:
+
+sudo ldconfig
+
+🔁 Then Try Installing the Python Package Again
+pip install lgpio
+
+✅ Summary
+Issue	Fix
+cannot find -llgpio	Install liblgpio.so (via apt or build from source)
+swig: No such file or directory	Install swig
+Build and install lgpio from source
+Step-by-step:
+
+Clone the repo:
+
+git clone https://github.com/joan2937/lg
+cd lg/lgpio
+
+
+Build and install:
+
+make
+sudo make install
+
+
+Verify:
+Check if liblgpio.so is in your library path:
+
+ls /usr/local/lib | grep lgpio
+
+
+You should see something like:
+
+liblgpio.so
+
+
+Update linker cache:
+
+sudo ldconfig
+
+🔁 Then Try Installing the Python Package Again
+pip install lgpio
+
+✅ Summary
+Issue	Fix
+cannot find -llgpio	Install liblgpio.so (via apt or build from source)
+swig: No such file or directory	Install swig
